@@ -7,7 +7,6 @@ public class OrdenacaoMarge {
 	}
 	
 	public int [] mergeSort(int[] vet, int i, int f) {
-		System.out.println("Vetor da posição" + i + "até " + f);
 		if (i < f) {
 			int m = (i + f)/2;
 			mergeSort(vet,i,m);
@@ -18,11 +17,13 @@ public class OrdenacaoMarge {
 	}
 	private void intercala(int[] vet, int i, int m, int f) {
 		int aux []= new int [vet.length];
-		for (int l = i; l<=f; i++) {
+		for (int l = i; l<=f; l++) {
 			aux[i]=vet[i];
 		}
+		
 		int e = i;
 		int d = m +1;
+		
 		for(int c = i; c<= f; c++) {
 			if (e > m) {
 				vet[c]= aux[d];
